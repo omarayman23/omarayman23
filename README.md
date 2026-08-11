@@ -20,7 +20,6 @@
 #### 👷 Check out what I'm currently working on
 
 - **AdImmunity: Ad Blocker & Privacy** - Google Chrome Extension
-- **Algorithm Visuals** - Building interactive UI elements to visualize complex algorithms.
 - **Options Trading Backtester** - Engineering a local data-processing engine for quantitative analysis using market APIs.
 
 #### 🌱 My latest experiences
