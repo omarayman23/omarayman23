@@ -1,5 +1,5 @@
 > [!NOTE]
-> Hello there! I'm a Computer Science student based in Virginia, available for hire. Whether you're looking for someone for an existing project, or need a developer with experience building browser extensions, user interfaces, or quantitative analysis tools, feel free to email me at [`o.18hamdan@outlook.com`](mailto:o.18hamdan@outlook.com). I'll be happy to send you my CV 🤝
+> Hello there! I'm available for hire. Whether you're looking for someone for an existing project, or need a developer with experience building browser extensions, user interfaces, or quantitative analysis tools, feel free to email me at [`o.18hamdan@outlook.com`](mailto:o.18hamdan@outlook.com). I'll be happy to send you my CV 🤝
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/90/f2/ec/90f2ecf632d134cc2c82588baabc64fe.gif" alt="coding" width="100%" />
@@ -19,7 +19,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- **AdImmunity: Ad Blocker & Privacy** - Google Chrome Extension
+- **AdImmunity: Ad Blocker & Privacy** - Google Chrome Extension(https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)
 - **Options Trading Backtester** - Engineering a local data-processing engine for quantitative analysis using market APIs.
 
 #### 🌱 My latest experiences
