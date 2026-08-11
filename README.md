@@ -19,12 +19,13 @@
 
 #### 👷 Check out what I'm currently working on
 
-- **Tab Saver & PhotoAlarm** - Developing custom personal web applications and browser utilities.
+- **AdImmunity: Ad Blocker & Privacy** - Google Chrome Extension
 - **Algorithm Visuals** - Building interactive UI elements to visualize complex algorithms.
 - **Options Trading Backtester** - Engineering a local data-processing engine for quantitative analysis using market APIs.
 
 #### 🌱 My latest experiences
 
+- **My Natural Me** - Served as a Web Development Intern, creating a repo with over 100 partners and migrating company website from word press to a custom-coded website.
 - **NASA L'SPACE Academy** - Served as a Project Manager, drafting technical proposals and project management approaches.
 - **Yapn** - Built a call analytics dashboard during my Software Engineering Internship.
 
