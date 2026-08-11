@@ -1,55 +1,33 @@
 > [!NOTE]
-> Hello there! I'm available for hire. Whether you're looking for someone for an existing project or building a team for a startup,
-> feel free to email me at [`o.18hamdan@outlook.com`](mailto:o.18hamdan@outlook.com). I'll be happy to send you my CV 🤝
+> Hello there! I'm a Computer Science student based in Virginia, available for hire. Whether you're looking for someone for an existing project, or need a developer with experience building browser extensions, user interfaces, or quantitative analysis tools, feel free to email me at [`o.18hamdan@outlook.com`](mailto:o.18hamdan@outlook.com). I'll be happy to send you my CV 🤝
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/90/f2/ec/90f2ecf632d134cc2c82588baabc64fe.gif" alt="coding" width="100%" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tarampampam&show_icons=true&hide_border=true&layout=compactdark&hide_rank=true&include_all_commits=true&theme=chartreuse-dark&bg_color=00000000">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=tarampampam&show_icons=true&hide_border=true&layout=compact&hide_rank=true&include_all_commits=true&theme=default&bg_color=00000000">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&layout=compactdark&hide_rank=true&include_all_commits=true&theme=chartreuse-dark&bg_color=00000000">
+  <img align="left" src="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&layout=compact&hide_rank=true&include_all_commits=true&theme=default&bg_color=00000000">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tarampampam&exclude_repo=laravel-roadrunner-in-docker&layout=compact&hide_border=true&langs_count=8&theme=chartreuse-dark&bg_color=00000000">
-  <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarampampam&exclude_repo=laravel-roadrunner-in-docker&layout=compact&hide_border=true&langs_count=8&theme=default&bg_color=00000000">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&theme=chartreuse-dark&bg_color=00000000">
+  <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&theme=default&bg_color=00000000">
 </picture>
 
 <br clear="both"/>
 
 #### 👷 Check out what I'm currently working on
 
+- **Tab Saver & PhotoAlarm** - Developing custom personal web applications and browser utilities.
+- **Algorithm Visuals** - Building interactive UI elements to visualize complex algorithms.
+- **Options Trading Backtester** - Engineering a local data-processing engine for quantitative analysis using market APIs.
 
-- [Ad-Immunity-Ad-Blocker](https://github.com/Ad-Immunity-Ad-Blocker) 
-- [gacts/directory-listing](https://github.com/gacts/directory-listing)
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages)
-- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot)
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) 
+#### 🌱 My latest experiences
 
-#### 🌱 My latest projects
-
-
-- [tarampampam/microcheck](https://github.com/tarampampam/microcheck) - 🧪 Lightweight health check utilities for Docker containers
-- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram
-- [tarampampam/url-shortener](https://github.com/tarampampam/url-shortener) - 🌩 A simple URL shortener app built with Cloudflare Workers
-
-#### 🚀 Latest releases I've contributed to
-
-
-- [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) ([v0.0.4](https://github.com/alexzulu/dayz-stats-tg-bot/releases/tag/v0.0.4), 3 weeks ago)
-- [tarampampam/error-pages](https://github.com/tarampampam/error-pages) ([v4.2.4](https://github.com/tarampampam/error-pages/releases/tag/v4.2.4), 3 weeks ago) - 🪂 Tiny, zero-dep HTTP server &amp; Docker image serving pretty, themeable, localized HTTP error pages — drop-in for Traefik, Nginx, Kubernetes, and more
-- [tarampampam/3proxy-docker](https://github.com/tarampampam/3proxy-docker) ([v2.2.0](https://github.com/tarampampam/3proxy-docker/releases/tag/v2.2.0), 1 month ago) - 🥷 Powerful and lightweight proxy server (3proxy) in a minimal docker image
-- [tarampampam/video-dl-bot](https://github.com/tarampampam/video-dl-bot) ([v1.4.2](https://github.com/tarampampam/video-dl-bot/releases/tag/v1.4.2), 1 month ago) - 🤖 A Telegram bot for downloading videos from various platforms directly within Telegram
-
-#### 🔨 Latest Pull Requests I published
-
-
-- [✨ feat(tgbot): Enhance player list display with emojis and sorting](https://github.com/alexzulu/dayz-stats-tg-bot/pull/6) on [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) (3 weeks ago)
-- [fix: Refactor source code and improve A2C/RConn connections handling](https://github.com/alexzulu/dayz-stats-tg-bot/pull/5) on [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) (3 weeks ago)
-- [✨ feat: Add BattlEye RCon support for player names](https://github.com/alexzulu/dayz-stats-tg-bot/pull/4) on [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) (3 weeks ago)
-- [🚀 ci: Set up GitHub Actions for CI/CD and Dependabot](https://github.com/alexzulu/dayz-stats-tg-bot/pull/1) on [alexzulu/dayz-stats-tg-bot](https://github.com/alexzulu/dayz-stats-tg-bot) (3 weeks ago)
+- **NASA L'SPACE Academy** - Served as a Project Manager, drafting technical proposals and project management approaches.
+- **Yapn** - Built a call analytics dashboard during my Software Engineering Internship.
 
 #### 💬 Feedback
 
-If you use one of my projects, I'd love to hear from you! Please don't hesitate to share what you liked and what could be improved. Have an issue? Open a ticket - I don't bite and will do my best to help!
+If you want to collaborate on software projects, discuss financial engineering, or just talk about STEM topics, feel free to reach out! I'm always looking to learn and build new things. Have an issue or an idea? I don't bite and will do my best to help!
