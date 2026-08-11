@@ -19,7 +19,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- **AdImmunity: Ad Blocker & Privacy** - Google Chrome Extension(https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)
+- **[AdImmunity: Ad Blocker & Privacy](https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)** - Google Chrome Extension
 - **Options Trading Backtester** - Engineering a local data-processing engine for quantitative analysis using market APIs.
 
 #### 🌱 My latest experiences
