@@ -1,8 +1,8 @@
-<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" width="100%" alt="Coding Banner">
-
-### ℹ️ Note
+*Note*
 
 Hello there! I'm a Computer Science student based in Virginia. I enjoy diving into software engineering, building everything from browser extensions and user interfaces to quantitative analysis and financial engineering tools. 🤝
+
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" width="100%" alt="Coding Banner">
 
 ### 👷 Check out what I'm currently working on
 
@@ -13,7 +13,7 @@ Hello there! I'm a Computer Science student based in Virginia. I enjoy diving in
 ### 🌱 My latest experiences
 
 *   **NASA L'SPACE Academy** - Served as a Project Manager, drafting technical proposals and project management approaches.
-*   **Yapn** - Built a full-stack call analytics dashboard during my Software Engineering Internship.
+*   **Yapn** - Built a call analytics dashboard during my Software Engineering Internship.
 
 ### 💬 Feedback & Contact
 
