@@ -1,5 +1,5 @@
 > [!NOTE]
-> Hello there! I'm available for hire. Whether you're looking for someone for an existing project, or need a developer with experience building browser extensions, user interfaces, or quantitative analysis tools, feel free to email me at [`o.18hamdan@outlook.com`](mailto:o.18hamdan@outlook.com). I'll be happy to send you my CV 🤝
+> Hello there! I'm available for hire. Whether you're looking for someone for an existing project, or need a developer with experience building browser extensions, user interfaces, or quantitative analysis tools, feel free to email me at [`oahamdan@outlook.com`](mailto:oahamdan@outlook.com). I'll be happy to send you my CV 🤝
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/90/f2/ec/90f2ecf632d134cc2c82588baabc64fe.gif" alt="coding" width="100%" />
@@ -19,15 +19,15 @@
 
 #### 👷 Check out what I'm currently working on
 
-- **[AdImmunity: Ad Blocker & Privacy](https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)** - Google Chrome Extension
-- **Options Trading Backtester** - Engineering a local data-processing engine for quantitative analysis using market APIs.
+- **[AdBlocker: Ad Defense](https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)** - Google Chrome Extension
+- **Pseudo-money** - YouTube Automation Pipeline 
 
 #### 🌱 My latest experiences
 
-- **My Natural Me** - Served as a Web Development Intern, creating a repo with over 100 partners and migrating company website from word press to a custom-coded website.
-- **NASA L'SPACE Academy** - Served as a Project Manager, drafting technical proposals and project management approaches.
-- **Yapn** - Built a call analytics dashboard during my Software Engineering Internship.
-
+- **My Natural Me** - Web Development Intern
+- **NASA L'SPACE Academy** - Software Engineer
+- **Yapn** - Full-stack Engineer Intern
+  
 #### 💬 Feedback
 
 If you want to collaborate on software projects, discuss financial engineering, or just talk about STEM topics, feel free to reach out! I'm always looking to learn and build new things. Have an issue or an idea? I don't bite and will do my best to help!
