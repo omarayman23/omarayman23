@@ -1,33 +1,47 @@
+<div align="left">
+
+# Omar Hamdan
+
+**Software Engineer** · Browser Extensions · Full-Stack UI · Quantitative Tools
+
+[![Email](https://img.shields.io/badge/oahamdan%40outlook.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:oahamdan@outlook.com)
+[![Status](https://img.shields.io/badge/Available_for_Hire-30363d?style=flat-square&logo=github&logoColor=white)](mailto:oahamdan@outlook.com)
+
+</div>
+
+---
+
 > [!NOTE]
-> Hello there! I'm available for hire. Whether you're looking for someone for an existing project, or need a developer with experience building browser extensions, user interfaces, or quantitative analysis tools, feel free to email me at [`oahamdan@outlook.com`](mailto:oahamdan@outlook.com). I'll be happy to send you my CV 🤝
+> Available for hire. Whether you need help on an existing project or a developer experienced in browser extensions, user interfaces, or quantitative analysis tools, email me at [`oahamdan@outlook.com`](mailto:oahamdan@outlook.com) and I'll be happy to send over my CV.
+
+### Currently Building
+
+- **[Ad Defense](https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)** — Privacy-focused ad blocker for Google Chrome.
+- **Pseudo-money** — Automated YouTube video production pipeline.
+
+### Experience
+
+| Role | Organization |
+| :--- | :--- |
+| **Web Development Intern** | My Natural Me |
+| **Software Engineer** | NASA L'SPACE Academy |
+| **Full-Stack Engineer Intern** | Yapn |
+
+### GitHub Activity
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/90/f2/ec/90f2ecf632d134cc2c82588baabc64fe.gif" alt="coding" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&bg_color=00000000">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&title_color=1f2328&text_color=656d76&icon_color=656d76&bg_color=00000000" alt="Omar Hamdan's GitHub Stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&title_color=e6edf3&text_color=8b949e&bg_color=00000000">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&title_color=1f2328&text_color=656d76&bg_color=00000000" alt="Most Used Languages">
+  </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&layout=compactdark&hide_rank=true&include_all_commits=true&theme=chartreuse-dark&bg_color=00000000">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&layout=compact&hide_rank=true&include_all_commits=true&theme=default&bg_color=00000000">
-</picture>
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&theme=chartreuse-dark&bg_color=00000000">
-  <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&theme=default&bg_color=00000000">
-</picture>
+### Let's Connect
 
-<br clear="both"/>
-
-#### 👷 Check out what I'm currently working on
-
-- **[AdBlocker: Ad Defense](https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)** - Google Chrome Extension
-- **Pseudomoney** - YouTube Automation Pipeline 
-
-#### 🌱 My latest experiences
-
-- **My Natural Me** - Web Development Intern
-- **NASA L'SPACE Academy** - Software Engineer
-- **Yapn** - Full-stack Engineer Intern
-  
-#### 💬 Feedback
-
-If you want to collaborate on software projects, discuss financial engineering, or just talk about STEM topics, feel free to reach out! I'm always looking to learn and build new things. Have an issue or an idea? I don't bite and will do my best to help!
+Always open to collaborating on software projects, discussing financial engineering, or talking STEM. Feel free to reach out via [email](mailto:oahamdan@outlook.com).
