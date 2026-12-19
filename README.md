@@ -1,8 +1,6 @@
 <div align="left">
 
-# Omar Hamdan
-
-**Full-stack Engineer** · Browser Extensions · Full-Stack UI · Quantitative Tools
+# Omar Hamdan · Full-stack Engineer
 
 [![Email](https://img.shields.io/badge/oahamdan%40outlook.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:oahamdan@outlook.com)
 [![Status](https://img.shields.io/badge/Available_for_Hire-30363d?style=flat-square&logo=github&logoColor=white)](mailto:oahamdan@outlook.com)
