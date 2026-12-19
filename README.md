@@ -5,10 +5,6 @@
 [![Email](https://img.shields.io/badge/oahamdan%40outlook.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:oahamdan@outlook.com)
 [![Status](https://img.shields.io/badge/Available_for_Hire-30363d?style=flat-square&logo=github&logoColor=white)](mailto:oahamdan@outlook.com)
 
-</div>
-
----
-
 > [!NOTE]
 > Available for hire. Whether you need help on an existing project or a developer experienced in browser extensions, user interfaces, or quantitative analysis tools, email me at [`oahamdan@outlook.com`](mailto:oahamdan@outlook.com) and I'll be happy to send over my CV.
 
