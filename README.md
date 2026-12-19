@@ -20,7 +20,7 @@
 #### 👷 Check out what I'm currently working on
 
 - **[AdBlocker: Ad Defense](https://chromewebstore.google.com/detail/adimmunity-ad-blocker-pri/lnoponmddlnbkgkmpkmdpjgclpinplkk)** - Google Chrome Extension
-- **Pseudo-money** - YouTube Automation Pipeline 
+- **Pseudomoney** - YouTube Automation Pipeline 
 
 #### 🌱 My latest experiences
 
