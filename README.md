@@ -10,12 +10,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&bg_color=00000000">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&title_color=1f2328&text_color=656d76&icon_color=656d76&bg_color=00000000" alt="Omar Hamdan's GitHub Stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&bg_color=00000000">
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=omarayman23&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&title_color=1f2328&text_color=656d76&icon_color=656d76&bg_color=00000000" alt="Omar Hamdan's GitHub Stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&title_color=e6edf3&text_color=8b949e&bg_color=00000000">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&title_color=1f2328&text_color=656d76&bg_color=00000000" alt="Most Used Languages">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&title_color=e6edf3&text_color=8b949e&bg_color=00000000">
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=omarayman23&layout=compact&hide_border=true&langs_count=8&title_color=1f2328&text_color=656d76&bg_color=00000000" alt="Most Used Languages">
   </picture>
 </p>
 
